@@ -1,0 +1,13 @@
+apiversion: v1
+kind: Pod
+metadata:
+  name: mundial-web-pod
+  labels:
+    app: mundial-web
+spec:
+  containers:
+  - name: web
+    image: mundial-web:kael
+    imagePullPolicy: Never
+    ports:
+    - containerPort: 80
